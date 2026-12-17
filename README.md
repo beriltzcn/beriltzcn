@@ -23,6 +23,9 @@
   <a href="https://www.linkedin.com/in/beril-tezcan/">
     <img src="https://img.shields.io/badge/LinkedIn-Beril%20Tezcan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <a href="https://dev.to/beril_tezcan">
+    <img src="https://img.shields.io/badge/DEV.to-@beril__tezcan-312e81?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV.to" />
+  </a>
 </div>
 
 <br/>
