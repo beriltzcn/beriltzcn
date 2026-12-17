@@ -6,7 +6,7 @@
 <!-- Animated Typing SVG -->
 <div align="center">
   <a href="https://beril.dev/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Crafting+reliable+.NET+%26+React+apps;Building+quality+through+QA+%26+test+automation;Exploring+AI+integration+%26+clean+architecture" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Crafting+reliable+.NET+%26+React+apps;Exploring+AI+integration+%26+clean+architecture;Passionate+about+QA+%26+test+automation" alt="Typing SVG" />
   </a>
 </div>
 
@@ -27,13 +27,13 @@
 
 <br/>
 
-> I'm a Software Engineer passionate about building reliable software, test automation, and AI-powered applications. Always learning, building, and improving.
+> I'm a Software Engineer passionate about building reliable software, AI-powered applications, and test automation. Always learning, building, and improving.
 
 ### 🚀 What I'm Working On & Learning
 - 🏗️ Deepening expertise in **Advanced .NET development** and **ASP.NET Core**
 - 🤖 Building **AI integrations** in software applications
 - 📐 Focused on **Software architecture**, backend APIs, and **clean code**
-- 🧪 Championing **QA** and **Test automation best practices**
+- 🧪 Exploring **QA** and **Test automation best practices**
 
 ---
 
