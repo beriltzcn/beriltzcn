@@ -1,49 +1,91 @@
+<!-- Top Animated Neon Wave Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:7c3aed,100:06b6d4&height=210&section=header&text=Hi,%20I'm%20Beril%20Tezcan!&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20QA%20Engineer&descAlignY=58" width="100%" />
+</div>
 
-# Hi, I'm Beril! 👋
+<!-- Animated Typing SVG -->
+<div align="center">
+  <a href="https://beril.dev/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Software+Engineer+%26+QA+Engineer;Building+clean+.NET%2C+Python+%26+React+apps;Exploring+AI+integration+%26+Test+Automation;Blog+%26+Portfolio+%E2%86%92+beril.dev" alt="Typing SVG" />
+  </a>
+</div>
 
-### Software Engineer | QA Engineer
+<br/>
 
-I'm a Software Engineer interested in building reliable software, test automation, and AI-powered applications.
+<!-- Connect Badges -->
+<div align="center">
+  <a href="https://beril.dev/">
+    <img src="https://img.shields.io/badge/Blog%20%26%20Portfolio-beril.dev-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Blog & Portfolio" />
+  </a>
+  <a href="https://github.com/beriltzcn">
+    <img src="https://img.shields.io/badge/GitHub-@beriltzcn-1e1b4b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/beril-tezcan/">
+    <img src="https://img.shields.io/badge/LinkedIn-Beril%20Tezcan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</div>
 
-I'm passionate about software development and quality assurance. I enjoy developing reliable applications, testing software, and continuously learning new technologies to improve my technical skills.
+<br/>
+
+> I'm a Software Engineer passionate about building reliable software, test automation, and AI-powered applications. Always learning, building, and improving.
+
+### 🚀 What I'm Working On & Learning
+- 🏗️ Deepening expertise in **Advanced .NET development** and **ASP.NET Core**
+- 🤖 Building **AI integrations** in software applications
+- 📐 Focused on **Software architecture**, backend APIs, and **clean code**
+- 🧪 Championing **QA** and **Test automation best practices**
 
 ---
 
-### 🚀 What I'm working on
+### ⭐ Featured Project
+<div align="center">
+  <a href="https://github.com/beriltzcn/strava-heatmap">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=beriltzcn&repo=strava-heatmap&theme=tokyonight&hide_border=true" alt="strava-heatmap" />
+  </a>
+</div>
 
-- Building applications with **.NET and ASP.NET Core**
-- Developing AI-powered tools and applications
-- Improving software quality through **QA and Test Automation**
-- Exploring backend architecture, APIs, and databases
+- **[Strava Heatmap](https://github.com/beriltzcn/strava-heatmap)** — Self-hosted web app integrating with Strava via OAuth 2.0 to visualize fitness activities and GPS route heatmaps (`ASP.NET Core`, `EF Core`, `SQLite`, `React`, `Leaflet`).
+
+---
 
 ### 🛠️ Tech Stack
 
-**Languages**
-- C#, Python, PHP, JavaScript, SQL
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,py,php,js,fastapi,react,html,css,sqlite,git,githubactions,docker,postman&perline=7" alt="Tech Stack Icons" />
+  </a>
+</div>
 
-**Backend**
-- .NET, ASP.NET Core, FastAPI, REST APIs
+<br/>
 
-**Frontend**
-- React, HTML, CSS
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | `C#` · `Python` · `PHP` · `JavaScript` · `SQL` |
+| **Backend & APIs** | `.NET` · `ASP.NET Core` · `FastAPI` · `REST APIs` |
+| **Frontend** | `React` · `HTML` · `CSS` |
+| **Databases** | `SQL Server` · `SQLite` · `PL/SQL` |
+| **Tools & DevOps** | `Git` · `GitHub Actions` · `Docker` · `Postman` |
 
-**Database**
-- SQL Server, SQLite
+---
 
-**Tools & Technologies**
-- Git, GitHub Actions, Docker, Postman
+### 📊 GitHub Stats
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=beriltzcn&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=beriltzcn&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
 
-### 🌱 Currently learning
+<br/>
 
-- Advanced .NET development
-- AI integration in software applications
-- Software architecture and clean code
-- Test automation best practices
+### 🐍 Contribution Snake
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/beriltzcn/beriltzcn/raw/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/beriltzcn/beriltzcn/raw/output/github-snake.svg" />
+    <img alt="github-snake" src="https://github.com/beriltzcn/beriltzcn/raw/output/github-snake-dark.svg" />
+  </picture>
+</div>
 
-### 📫 Connect with me
-
-- 🌐 Blog & Portfolio: [beril.dev](https://beril.dev)
-- 💻 GitHub: [@beriltzcn](https://github.com/beriltzcn)
-- 💼 LinkedIn: [Beril Tezcan](https://www.linkedin.com/in/beril-tezcan/)
-
-⭐ Always learning, building, and improving.
+<!-- Bottom Animated Neon Wave Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:7c3aed,100:4f46e5&height=120&section=footer" width="100%" />
+</div>
