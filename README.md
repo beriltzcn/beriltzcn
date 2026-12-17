@@ -94,7 +94,7 @@
 
 ### 📊 GitHub Stats
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=beriltzcn&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=beriltzcn&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
   <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=beriltzcn&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
