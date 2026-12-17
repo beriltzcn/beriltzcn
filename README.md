@@ -27,8 +27,6 @@
 
 <br/>
 
-> I'm a Software Engineer passionate about building reliable software, AI-powered applications, and test automation. Always learning, building, and improving.
-
 ### 🚀 What I'm Working On & Learning
 - 🏗️ Deepening expertise in **Advanced .NET development** and **ASP.NET Core**
 - 🤖 Building **AI integrations** in software applications
