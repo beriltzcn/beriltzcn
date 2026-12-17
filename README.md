@@ -38,13 +38,10 @@
 ---
 
 ### ⭐ Featured Project
-<div align="center">
-  <a href="https://github.com/beriltzcn/strava-heatmap">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=beriltzcn&repo=strava-heatmap&theme=tokyonight&hide_border=true" alt="strava-heatmap" />
-  </a>
-</div>
+**[🗺️ Strava Heatmap](https://github.com/beriltzcn/strava-heatmap)** &nbsp;![Stars](https://img.shields.io/github/stars/beriltzcn/strava-heatmap?style=flat-square&color=6366f1) &nbsp;![Last Commit](https://img.shields.io/github/last-commit/beriltzcn/strava-heatmap?style=flat-square&color=06b6d4)
 
-- **[Strava Heatmap](https://github.com/beriltzcn/strava-heatmap)** — Self-hosted web app integrating with Strava via OAuth 2.0 to visualize fitness activities and GPS route heatmaps (`ASP.NET Core`, `EF Core`, `SQLite`, `React`, `Leaflet`).
+> Self-hosted Strava OAuth 2.0 integration & GPS route heatmap visualizer built with `ASP.NET Core`, `EF Core`, `SQLite`, `React`, and `Leaflet`.  
+> 🔗 [View Repository](https://github.com/beriltzcn/strava-heatmap) · 📝 [Read the Blog Post](https://www.beril.dev/blog/strava-heatmap)
 
 ---
 
