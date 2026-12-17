@@ -6,7 +6,7 @@
 <!-- Animated Typing SVG -->
 <div align="center">
   <a href="https://beril.dev/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Software+Engineer+%26+QA+Engineer;Building+clean+.NET%2C+Python+%26+React+apps;Exploring+AI+integration+%26+Test+Automation;Blog+%26+Portfolio+%E2%86%92+beril.dev" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Crafting+reliable+.NET+%26+React+apps;Building+quality+through+QA+%26+test+automation;Exploring+AI+integration+%26+clean+architecture" alt="Typing SVG" />
   </a>
 </div>
 
@@ -52,7 +52,7 @@
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,py,php,js,fastapi,react,html,css,sqlite,git,githubactions,docker,postman&perline=7" alt="Tech Stack Icons" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,php,js,fastapi,react,html,css,sqlite,git,githubactions,docker,postman&perline=7" alt="Tech Stack Icons" />
   </a>
 </div>
 
@@ -60,7 +60,7 @@
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | `C#` · `Python` · `PHP` · `JavaScript` · `SQL` |
+| **Languages** | `C#` · `PHP` · `JavaScript` · `SQL` |
 | **Backend & APIs** | `.NET` · `ASP.NET Core` · `FastAPI` · `REST APIs` |
 | **Frontend** | `React` · `HTML` · `CSS` |
 | **Databases** | `SQL Server` · `SQLite` · `PL/SQL` |
