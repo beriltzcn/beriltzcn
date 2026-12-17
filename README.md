@@ -38,10 +38,37 @@
 ---
 
 ### ⭐ Featured Project
-**[🗺️ Strava Heatmap](https://github.com/beriltzcn/strava-heatmap)** &nbsp;![Stars](https://img.shields.io/github/stars/beriltzcn/strava-heatmap?style=flat-square&color=6366f1) &nbsp;![Last Commit](https://img.shields.io/github/last-commit/beriltzcn/strava-heatmap?style=flat-square&color=06b6d4)
 
-> Self-hosted Strava OAuth 2.0 integration & GPS route heatmap visualizer built with `ASP.NET Core`, `EF Core`, `SQLite`, `React`, and `Leaflet`.  
-> 🔗 [View Repository](https://github.com/beriltzcn/strava-heatmap) · 📝 [Read the Blog Post](https://www.beril.dev/blog/strava-heatmap)
+<table>
+  <tr>
+    <td width="60%" valign="middle">
+      <h3>🗺️ <a href="https://github.com/beriltzcn/strava-heatmap">Strava Heatmap</a></h3>
+      <p>
+        <img src="https://img.shields.io/github/stars/beriltzcn/strava-heatmap?style=flat-square&color=6366f1" alt="Stars" />
+        <img src="https://img.shields.io/github/last-commit/beriltzcn/strava-heatmap?style=flat-square&color=06b6d4" alt="Last Commit" />
+      </p>
+      <p>
+        Self-hosted web app integrating with Strava via OAuth 2.0 to visualize fitness activities and GPS route heatmaps privately.
+      </p>
+      <p>
+        <code>ASP.NET Core</code> · <code>EF Core</code> · <code>React</code> · <code>SQLite</code> · <code>Leaflet</code>
+      </p>
+      <p>
+        <a href="https://github.com/beriltzcn/strava-heatmap">
+          <img src="https://img.shields.io/badge/View%20Code-1e1b4b?style=for-the-badge&logo=github&logoColor=white" alt="View Code" />
+        </a>
+        <a href="https://www.beril.dev/blog/strava-heatmap">
+          <img src="https://img.shields.io/badge/Blog%20Post-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Blog Post" />
+        </a>
+      </p>
+    </td>
+    <td width="40%" valign="middle" align="center">
+      <a href="https://github.com/beriltzcn/strava-heatmap">
+        <img src="https://www.beril.dev/uploads/ddf43cf2-9667-4ebb-94e8-0295d6bd1f07.png" alt="Strava Heatmap Preview" width="270" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
