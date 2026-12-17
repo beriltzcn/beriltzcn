@@ -64,7 +64,7 @@
     </td>
     <td width="40%" valign="middle" align="center">
       <a href="https://github.com/beriltzcn/strava-heatmap">
-        <img src="https://www.beril.dev/uploads/ddf43cf2-9667-4ebb-94e8-0295d6bd1f07.png" alt="Strava Heatmap Preview" width="270" />
+        <img src="https://github.com/user-attachments/assets/5e0d92e0-8ccd-4503-91d1-83bda1cdce58" alt="Strava Heatmap Preview" width="320" />
       </a>
     </td>
   </tr>
