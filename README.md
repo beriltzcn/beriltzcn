@@ -52,7 +52,7 @@
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,php,js,fastapi,react,html,css,sqlite,git,githubactions,docker,postman&perline=7" alt="Tech Stack Icons" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,php,js,react,html,css,sqlite,git,githubactions,docker,postman&perline=6" alt="Tech Stack Icons" />
   </a>
 </div>
 
@@ -61,7 +61,7 @@
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | `C#` · `PHP` · `JavaScript` · `SQL` |
-| **Backend & APIs** | `.NET` · `ASP.NET Core` · `FastAPI` · `REST APIs` |
+| **Backend & APIs** | `.NET` · `ASP.NET Core` · `REST APIs` |
 | **Frontend** | `React` · `HTML` · `CSS` |
 | **Databases** | `SQL Server` · `SQLite` · `PL/SQL` |
 | **Tools & DevOps** | `Git` · `GitHub Actions` · `Docker` · `Postman` |
