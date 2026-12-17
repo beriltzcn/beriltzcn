@@ -103,9 +103,9 @@
 ### 🐍 Contribution Snake
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/beriltzcn/beriltzcn/raw/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/beriltzcn/beriltzcn/raw/output/github-snake.svg" />
-    <img alt="github-snake" src="https://github.com/beriltzcn/beriltzcn/raw/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beriltzcn/beriltzcn/output/github-snake-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/beriltzcn/beriltzcn/output/github-snake.svg?v=2" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/beriltzcn/beriltzcn/output/github-snake-dark.svg?v=2" />
   </picture>
 </div>
 
